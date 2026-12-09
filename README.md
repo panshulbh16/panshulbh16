@@ -9,6 +9,9 @@ By day I architect **Oracle Cloud Redwood (Sales & Service)** systems at **Deloi
 
 ### 🚀 Featured work
 
+**[FlightNudge](https://flightnudge.com/)** &nbsp;·&nbsp; *Flight tracker in development*
+Flight updates, airport cab reminders and arrival tracking for family. [HeyTurbulence](https://heyturbulence.com/) adds a turbulence outlook for the route.
+
 **[🧭 Voykoo](https://voykoo.com)** &nbsp;·&nbsp; *AI travel planner*
 Plan a city break or a road trip around your dates, budget, interests and pace. Voykoo turns the idea into a day-by-day itinerary, with routes, stops and daily driving times for road trips. Publish a trip, invite friends or let other travellers request to join, then coordinate plans and split shared expenses in one place.
 
